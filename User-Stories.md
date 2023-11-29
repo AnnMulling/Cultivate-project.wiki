@@ -28,8 +28,49 @@
     * They can click on a Demo User button to log me in and allow me access as a normal user.
     * They can test the site's features and functionality without needing to stop and enter credentials.
 
-###Log Out
-* As a logged-in user,  they are provided with an easy-to-find log-out button on the navigation bar.
-  * While on any page of the site:
+### Log Out
+* As logged-in users,  they are provided with an easy-to-find log-out button on the navigation bar.
+  * While they are on any page of the site:
      * They can log out of their account and be redirected to the home page.
         * So that they can easily log out to keep their information secure.
+
+
+### 1. Task Board
+## Create a task board 
+* Logged-in users can create personal a board and set the board either to public or private
+  * When they are on the `/users/:id/boards`:
+    * User can add multiple lists to their board
+    * User can add multiple cards to their lists
+
+## Update 
+* Logged-in users can  make an update on or edit their lists and cards
+  * When they are on the `/users/:id/boards/:id`:
+    * User can edit their lists and cards on the lists 
+      * change title or description
+
+## Delete
+* Logged-in users can  delete their lists, cards, and board
+   * When they are on the `/users/:id/boards/:id`:
+    * Users can delete the board they own
+
+
+
+### 2. Starred / Prioritized Tasks Board 
+## Create a starred board
+* Logged-in users can create a starred board. The board contains all the cards(tasks) they want to prioritize.  
+  * When they are on the `/users/:id/starred_board/`
+     * User can add their desired cards (from their regular board) to this board. 
+     * User can create lists and add cards to the board
+  
+
+
+### 3. Set-time to finish 
+## Set time to stay focused
+* Logged-in users can interact with the feature. 
+  * When they are on the `/users/:id/set_time/`
+     * User can choose to interact with the feature in 2 ways:
+        * Planting tree
+        * Baking cookies/cake
+     * User can choose to stop the time or leave the page
+        * Tree will die
+        * Cookies/Cake will not be cooked
